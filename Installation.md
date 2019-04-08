@@ -1,0 +1,1 @@
+Download the repo to a folder of your webserver.
